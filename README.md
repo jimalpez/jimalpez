@@ -29,11 +29,11 @@ I'm a Full-Stack Developer passionate about building modern,
 reliable, and user-focused web applications. I enjoy turning 
 complex ideas into simple, functional, and scalable digital products.
 
-- 🚀 **Currently Building:** Full-stack applications, SaaS products, and AI-powered solutions.
-- 💻 **Core Expertise:** Modern frontend development, backend systems, REST APIs, and database architecture.
-- 🧠 **Currently Exploring:** AI agents, intelligent automation, and scalable system architecture.
-- 🤝 **Open to Collaboration:** Innovative projects, open-source contributions, and remote development opportunities.
-- 🎯 **My Goal:** Build meaningful software that solves real-world problems and delivers exceptional user experiences.
+🚀 **Currently Building:** Full-stack applications, SaaS products, and AI-powered solutions.
+💻 **Core Expertise:** Modern frontend development, backend systems, REST APIs, and database architecture.
+🧠 **Currently Exploring:** AI agents, intelligent automation, and scalable system architecture.
+🤝 **Open to Collaboration:** Innovative projects, open-source contributions, and remote development opportunities.
+🎯 **My Goal:** Build meaningful software that solves real-world problems and delivers exceptional user experiences.
 
 ---
 
