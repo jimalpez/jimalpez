@@ -1,6 +1,6 @@
 <div align="center">
   
-<img src="https://github.com/jimalpez/jimalpez/blob/74ccebc110d3878370bc110884a09e7f2f89f72a/code-me.gif" alt="GIF" />
+<img src="https://github.com/jimalpez/jimalpez/blob/main/Neon%20Developer%20Workspace%20at%20Night.png" alt="GIF" />
 
 &nbsp;
 
