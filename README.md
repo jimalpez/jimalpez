@@ -4,25 +4,49 @@
 
 &nbsp;
 
-# Hi there 👋 I'm Jim Alpez
 
-### Welcome to my GitHub!
-<i>I'm passionate about web development, coding, and always excited to learn and explore new technologies.</i>
+<h1 align="center">Hey there, I'm Jim Alpez 👋</h1>
 
-&nbsp;
+<h3 align="center">
+  Full-Stack Developer | SaaS Builder
+</h3>
 
-</div>
+<p align="center">
+  Next.js • React • TypeScript • Node.js • PostgreSQL
+</p>
 
-🔭 I’m currently working on WordPress projects and ReactJS <br />
-🌱 I’m currently learning FastAPI, and modern web development techniques <br />
-👯 I’m looking to collaborate on open-source web projects and innovative web development solutions <br />
-💬 Ask me about WordPress development, React.js, or FastAPI. I'm also happy to chat about web development trends! <br />
-📫 How to reach me: <a href="mailto:jim.alpez06gmail.com">jim.alpez06gmail.com</a> <br />
-⚡ Fun fact: When I'm not coding, you'll find me exploring the latest tech trends or tinkering with new app ideas. <br />
+<p align="center">
+  <i>
+    Building scalable applications, intuitive digital experiences,
+    and solutions to real-world problems.
+  </i>
+</p>
 
-&nbsp;
+---
 
-Let’s connect and build something awesome together! 🚀
+## 👨‍💻 About Me
+
+I'm a Full-Stack Developer passionate about building modern, 
+reliable, and user-focused web applications. I enjoy turning 
+complex ideas into simple, functional, and scalable digital products.
+
+- 🚀 **Currently Building:** Full-stack applications, SaaS products, and AI-powered solutions.
+- 💻 **Core Expertise:** Modern frontend development, backend systems, REST APIs, and database architecture.
+- 🧠 **Currently Exploring:** AI agents, intelligent automation, and scalable system architecture.
+- 🤝 **Open to Collaboration:** Innovative projects, open-source contributions, and remote development opportunities.
+- 🎯 **My Goal:** Build meaningful software that solves real-world problems and delivers exceptional user experiences.
+
+---
+
+<p align="center">
+  <b>Let's build something meaningful together.</b>
+</p>
+
+<p align="center">
+  <a href="mailto:jim.alpez06@gmail.com">
+    <img src="https://img.shields.io/badge/Email_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
 
 &nbsp;
 
